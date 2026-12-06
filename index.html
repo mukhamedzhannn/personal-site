@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Mukhamejan Kystaubekov</title>
+  <meta name="description" content="Personal website of Mukhamejan Kystaubekov, Information Systems student at KBTU.">
+  <link rel="stylesheet" href="styles/main.css">
+  <script src="js/i18n.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="a11y.skip">Skip to content</a>
+
+  <div class="layout">
+    <header class="side" id="site-header">
+      <div class="side-top">
+        <a class="brand" href="#intro" data-i18n="brand">M. Kystaubekov</a>
+
+        <div class="lang" role="group" aria-label="Choose language" data-i18n-attr="aria-label:lang.label">
+          <button type="button" data-lang="kk" lang="kk" title="Қазақша" aria-label="Қазақша" aria-pressed="false">KZ</button>
+          <button type="button" data-lang="ru" lang="ru" title="Русский" aria-label="Русский" aria-pressed="false">RU</button>
+          <button type="button" data-lang="en" lang="en" title="English" aria-label="English" aria-pressed="false">EN</button>
+        </div>
+
+        <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="site-nav"
+                aria-label="Toggle menu" data-i18n-attr="aria-label:nav.menu">
+          <span class="menu-icon" aria-hidden="true"></span>
+        </button>
+      </div>
+
+      <nav id="site-nav" aria-label="Main navigation" data-i18n-attr="aria-label:nav.label">
+        <ul>
+          <li><a href="#intro" data-i18n="nav.intro">About</a></li>
+          <li><a href="#education" data-i18n="nav.education">Education</a></li>
+          <li><a href="#subjects" data-i18n="nav.subjects">Subjects</a></li>
+          <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="#interests" data-i18n="nav.interests">Interests</a></li>
+          <li><a href="#future" data-i18n="nav.future">Plans</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <noscript><p class="noscript">This website needs JavaScript to show its content and switch languages. / Сайтқа JavaScript қажет. / Для работы сайта нужен JavaScript.</p></noscript>
+
+      <section id="intro" aria-labelledby="intro-title" class="hero">
+        <p class="hello" data-i18n="hero.hello"></p>
+        <h1 id="intro-title" data-i18n="name"></h1>
+        <p class="role" data-i18n="hero.role"></p>
+        <p class="lead" data-i18n="hero.lead"></p>
+        <p><a class="button" href="#projects" data-i18n="hero.cta"></a></p>
+      </section>
+
+      <section id="education" aria-labelledby="education-title">
+        <h2 id="education-title" data-i18n="edu.title"></h2>
+        <dl class="facts">
+          <div><dt data-i18n="edu.university.label"></dt><dd data-i18n="edu.university.value"></dd></div>
+          <div><dt data-i18n="edu.major.label"></dt><dd data-i18n="edu.major.value"></dd></div>
+          <div id="school-row" hidden><dt data-i18n="edu.school.label"></dt><dd id="school-value"></dd></div>
+        </dl>
+      </section>
+
+      <section id="subjects" aria-labelledby="subjects-title">
+        <h2 id="subjects-title" data-i18n="subjects.title"></h2>
+        <p class="intro" data-i18n="subjects.intro"></p>
+        <ul class="entries" id="subjects-list"></ul>
+      </section>
+
+      <section id="projects" aria-labelledby="projects-title">
+        <h2 id="projects-title" data-i18n="projects.title"></h2>
+        <p class="intro" data-i18n="projects.intro"></p>
+        <ul class="entries" id="projects-list"></ul>
+        <h3 class="sub" data-i18n="projects.skills"></h3>
+        <ul class="chips" id="skills-list"></ul>
+      </section>
+
+      <section id="interests" aria-labelledby="interests-title">
+        <h2 id="interests-title" data-i18n="interests.title"></h2>
+        <h3 class="sub" data-i18n="hobbies.title"></h3>
+        <ul class="plain" id="hobbies-list"></ul>
+        <h3 class="sub" data-i18n="achievements.title"></h3>
+        <ul class="plain" id="achievements-list"></ul>
+        <h3 class="sub" data-i18n="extra.title"></h3>
+        <ul class="plain" id="extra-list"></ul>
+      </section>
+
+      <section id="future" aria-labelledby="future-title">
+        <h2 id="future-title" data-i18n="future.title"></h2>
+        <p data-i18n="future.body"></p>
+      </section>
+
+      <section id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title" data-i18n="contact.title"></h2>
+        <p data-i18n="contact.intro"></p>
+        <ul class="plain links" id="links-list"></ul>
+        <p id="contact-empty" hidden data-i18n="contact.empty"></p>
+        <h3 class="sub" data-i18n="privacy.title"></h3>
+        <p class="privacy" data-i18n="privacy.body"></p>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <p data-i18n="footer.note"></p>
+    <p><a href="#intro" data-i18n="footer.top">Back to top</a></p>
+  </footer>
+
+  <p class="sr-only" id="live" role="status" aria-live="polite"></p>
+</body>
+</html>
